@@ -6,6 +6,11 @@ name: xhs-captions
 description: "小红薯文案标题数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4
+display_name: "小红薯文案标题数据｜关键词搜索·作品文案·内容详情·互动数据"
+display_name_en: "Xiaohongshu Captions"
+description_zh: "小红薯文案标题公开数据（只读）：笔记标题、desc 正文、tags 话题标签、发布时间与互动数等结构化字段，关键词搜笔记（支持综合/最多点赞/最新排序、1天/7天/半年时间范围筛选），博主作品列表与粉丝获赞收藏数据，单篇笔记详情，笔记评论；按关键词做爆款选题与竞品对标（search→comment）。输出结构化 JSON，可直接导入 Excel/BI，用于选题、对标账号、竞品分析、舆情监控与文案标题数据整理。无需登录小红薯、不写操作、零第三方依赖。按量 Token 单次最多 10000 条；包月 Token 搜索 ≤40、作品 ≤30、评论 ≤20 条，超限返回 PLAN_LIMIT。"
+description_en: "Xiaohongshu (RedNote) public caption and title data, read-only: note titles, desc text, tags, publish time and engagement counters in structured JSON; keyword search for notes with sorting and time-range filters; a creator's post list with follower, like and collection counts; single note detail; note comments; supports viral topic selection and competitor benchmarking via search-to-comment playbooks. Structured JSON drops straight into Excel/BI for topic selection, competitor analysis, sentiment monitoring and caption/title data curation. No Xiaohongshu login, no write operations, zero third-party dependencies. Up to 10,000 records per metered call; on monthly plans search is capped at 40, posts at 30 and comments at 20, beyond which PLAN_LIMIT is returned."
+author: "新郑市怪奇信息技术工作室"
 homepage: https://www.guaikei.com
 metadata:
   openclaw:
